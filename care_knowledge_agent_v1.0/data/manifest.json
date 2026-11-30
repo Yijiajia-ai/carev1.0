@@ -1,0 +1,685 @@
+{
+  "org_id": "org_001",
+  "documents": [
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_NURS_001",
+      "document_name": "养老护理员培训教材·老年人生活照料",
+      "file_path": "data/raw/pdf/nursing/nursing_001_养老护理员培训教材·老年人生活照料_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "nursing",
+      "sub_type": "life_care",
+      "document_type": "training_manual",
+      "applicable_role": [
+        "caregiver",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_NURS_002",
+      "document_name": "养老护理员培训教材·老年人基础护理",
+      "file_path": "data/raw/pdf/nursing/nursing_002_养老护理员培训教材·老年人基础护理_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "nursing",
+      "sub_type": "basic_care",
+      "document_type": "training_manual",
+      "applicable_role": [
+        "caregiver",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_NURS_003",
+      "document_name": "失能老人照护操作规范",
+      "file_path": "data/raw/pdf/nursing/nursing_003_失能老人照护操作规范_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "nursing",
+      "sub_type": "disability_care",
+      "document_type": "operation_spec",
+      "applicable_role": [
+        "caregiver",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-03-15",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_NURS_004",
+      "document_name": "认知症老人照护指引",
+      "file_path": "data/raw/pdf/nursing/nursing_004_认知症老人照护指引_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "nursing",
+      "sub_type": "dementia_care",
+      "document_type": "guideline",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "social_worker"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-02-20",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_NURS_005",
+      "document_name": "老年人康复护理基础",
+      "file_path": "data/raw/pdf/nursing/nursing_005_老年人康复护理基础_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "nursing",
+      "sub_type": "rehabilitation_nursing",
+      "document_type": "training_manual",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "therapist"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-04-10",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_001",
+      "document_name": "护理员工作制度",
+      "file_path": "data/raw/pdf/institution/institution_001_护理员工作制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "staff_management",
+      "document_type": "regulation",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-05",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_002",
+      "document_name": "护理交接班制度",
+      "file_path": "data/raw/pdf/institution/institution_002_护理交接班制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "shift_handover",
+      "document_type": "regulation",
+      "applicable_role": [
+        "caregiver",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-05",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_003",
+      "document_name": "入住管理制度",
+      "file_path": "data/raw/pdf/institution/institution_003_入住管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "admission",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "nurse",
+        "social_worker"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-10",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_004",
+      "document_name": "药品管理制度",
+      "file_path": "data/raw/pdf/institution/institution_004_药品管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "medication_management",
+      "document_type": "regulation",
+      "applicable_role": [
+        "nurse",
+        "admin"
+      ],
+      "permission_level": "nurse",
+      "region": "全国",
+      "publish_date": "2025-01-10",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_005",
+      "document_name": "膳食管理制度",
+      "file_path": "data/raw/pdf/institution/institution_005_膳食管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "catering",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "caregiver",
+        "dietitian"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-12",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_006",
+      "document_name": "感染防控制度",
+      "file_path": "data/raw/pdf/institution/institution_006_感染防控制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "infection_control",
+      "document_type": "regulation",
+      "applicable_role": [
+        "nurse",
+        "caregiver",
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-12",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_007",
+      "document_name": "探视管理制度",
+      "file_path": "data/raw/pdf/institution/institution_007_探视管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "visitor",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "caregiver",
+        "reception"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-15",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_008",
+      "document_name": "护理安全管理制度",
+      "file_path": "data/raw/pdf/institution/institution_008_护理安全管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "safety_management",
+      "document_type": "regulation",
+      "applicable_role": [
+        "nurse",
+        "caregiver",
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-15",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_009",
+      "document_name": "健康档案管理制度",
+      "file_path": "data/raw/pdf/institution/institution_009_健康档案管理制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "archive",
+      "document_type": "regulation",
+      "applicable_role": [
+        "nurse",
+        "admin"
+      ],
+      "permission_level": "nurse",
+      "region": "全国",
+      "publish_date": "2025-01-18",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_INST_010",
+      "document_name": "培训与考核制度",
+      "file_path": "data/raw/pdf/institution/institution_010_培训与考核制度_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "institution",
+      "sub_type": "training",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-01-18",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_EMER_001",
+      "document_name": "老年人跌倒应急预案",
+      "file_path": "data/raw/pdf/emergency/emergency_001_老年人跌倒应急预案_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "emergency",
+      "sub_type": "fall",
+      "document_type": "emergency_plan",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-02-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_EMER_002",
+      "document_name": "老年人噎食应急预案",
+      "file_path": "data/raw/pdf/emergency/emergency_002_老年人噎食应急预案_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "emergency",
+      "sub_type": "choking",
+      "document_type": "emergency_plan",
+      "applicable_role": [
+        "caregiver",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-02-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_EMER_003",
+      "document_name": "老年人走失应急预案",
+      "file_path": "data/raw/pdf/emergency/emergency_003_老年人走失应急预案_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "emergency",
+      "sub_type": "wandering",
+      "document_type": "emergency_plan",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "admin",
+        "reception"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-02-05",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_EMER_004",
+      "document_name": "机构火灾应急预案",
+      "file_path": "data/raw/pdf/emergency/emergency_004_机构火灾应急预案_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "emergency",
+      "sub_type": "fire",
+      "document_type": "emergency_plan",
+      "applicable_role": [
+        "caregiver",
+        "nurse",
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2025-02-05",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_EMER_005",
+      "document_name": "心脑血管意外应急预案",
+      "file_path": "data/raw/pdf/emergency/emergency_005_心脑血管意外应急预案_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "emergency",
+      "sub_type": "cardio_cerebrovascular",
+      "document_type": "emergency_plan",
+      "applicable_role": [
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "nurse",
+      "region": "全国",
+      "publish_date": "2025-02-08",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_001",
+      "document_name": "中华人民共和国老年人权益保障法（节选）",
+      "file_path": "data/raw/pdf/policy/policy_001_中华人民共和国老年人权益保障法（节选）_2018修正.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "national_law",
+      "document_type": "law",
+      "applicable_role": [
+        "admin",
+        "nurse",
+        "social_worker"
+      ],
+      "permission_level": "public",
+      "region": "全国",
+      "publish_date": "2018-12-29",
+      "version": "2018修正",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_002",
+      "document_name": "养老机构服务安全基本规范（节选）",
+      "file_path": "data/raw/pdf/policy/policy_002_养老机构服务安全基本规范（节选）_GB-38600-2019.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "national_standard",
+      "document_type": "standard",
+      "applicable_role": [
+        "admin",
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "public",
+      "region": "全国",
+      "publish_date": "2019-12-27",
+      "version": "GB 38600-2019",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_003",
+      "document_name": "养老机构等级划分与评定（节选）",
+      "file_path": "data/raw/pdf/policy/policy_003_养老机构等级划分与评定（节选）_GBT-37276-2018.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "national_standard",
+      "document_type": "standard",
+      "applicable_role": [
+        "admin"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2020-12-01",
+      "version": "GB/T 37276-2018",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_004",
+      "document_name": "关于推进医养结合发展的指导意见（节选）",
+      "file_path": "data/raw/pdf/policy/policy_004_关于推进医养结合发展的指导意见（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "national_policy",
+      "document_type": "policy",
+      "applicable_role": [
+        "admin",
+        "nurse"
+      ],
+      "permission_level": "public",
+      "region": "全国",
+      "publish_date": "2022-07-18",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_005",
+      "document_name": "长期护理保险试点政策要点（节选）",
+      "file_path": "data/raw/pdf/policy/policy_005_长期护理保险试点政策要点（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "social_insurance",
+      "document_type": "policy",
+      "applicable_role": [
+        "admin",
+        "social_worker"
+      ],
+      "permission_level": "public",
+      "region": "试点地区",
+      "publish_date": "2023-05-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_006",
+      "document_name": "养老服务标准化建设行动方案（节选）",
+      "file_path": "data/raw/pdf/policy/policy_006_养老服务标准化建设行动方案（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "national_policy",
+      "document_type": "policy",
+      "applicable_role": [
+        "admin"
+      ],
+      "permission_level": "public",
+      "region": "全国",
+      "publish_date": "2024-03-20",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_007",
+      "document_name": "养老机构食品安全管理规定（节选）",
+      "file_path": "data/raw/pdf/policy/policy_007_养老机构食品安全管理规定（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "food_safety",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "dietitian"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2022-09-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_008",
+      "document_name": "养老机构消防安全管理规定（节选）",
+      "file_path": "data/raw/pdf/policy/policy_008_养老机构消防安全管理规定（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "fire_safety",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "nurse"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2023-01-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_009",
+      "document_name": "某省养老服务补贴实施办法（示例）",
+      "file_path": "data/raw/pdf/policy/policy_009_某省养老服务补贴实施办法（示例）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "local_policy",
+      "document_type": "policy",
+      "applicable_role": [
+        "admin",
+        "social_worker"
+      ],
+      "permission_level": "staff",
+      "region": "示例省",
+      "publish_date": "2024-06-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_POLI_010",
+      "document_name": "老年人健康信息与数据保护合规要求（节选）",
+      "file_path": "data/raw/pdf/policy/policy_010_老年人健康信息与数据保护合规要求（节选）_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "policy",
+      "sub_type": "data_compliance",
+      "document_type": "regulation",
+      "applicable_role": [
+        "admin",
+        "nurse"
+      ],
+      "permission_level": "nurse",
+      "region": "全国",
+      "publish_date": "2021-11-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_HEAL_001",
+      "document_name": "老年高血压健康管理要点",
+      "file_path": "data/raw/pdf/health/health_001_老年高血压健康管理要点_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "health",
+      "sub_type": "hypertension",
+      "document_type": "health_guide",
+      "applicable_role": [
+        "nurse",
+        "caregiver",
+        "doctor"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2024-08-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_HEAL_002",
+      "document_name": "老年糖尿病健康管理要点",
+      "file_path": "data/raw/pdf/health/health_002_老年糖尿病健康管理要点_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "health",
+      "sub_type": "diabetes",
+      "document_type": "health_guide",
+      "applicable_role": [
+        "nurse",
+        "caregiver",
+        "doctor"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2024-08-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_HEAL_003",
+      "document_name": "老年冠心病照护要点",
+      "file_path": "data/raw/pdf/health/health_003_老年冠心病照护要点_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "health",
+      "sub_type": "heart_disease",
+      "document_type": "health_guide",
+      "applicable_role": [
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2024-09-10",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_HEAL_004",
+      "document_name": "老年骨质疏松与骨折预防",
+      "file_path": "data/raw/pdf/health/health_004_老年骨质疏松与骨折预防_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "health",
+      "sub_type": "osteoporosis",
+      "document_type": "health_guide",
+      "applicable_role": [
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2024-09-10",
+      "version": "1.0",
+      "effective_status": "valid"
+    },
+    {
+      "org_id": "org_001",
+      "doc_id": "DOC_HEAL_005",
+      "document_name": "老年慢性呼吸系统疾病照护要点",
+      "file_path": "data/raw/pdf/health/health_005_老年慢性呼吸系统疾病照护要点_v1.pdf",
+      "file_type": "pdf",
+      "knowledge_type": "health",
+      "sub_type": "respiratory",
+      "document_type": "health_guide",
+      "applicable_role": [
+        "nurse",
+        "caregiver"
+      ],
+      "permission_level": "staff",
+      "region": "全国",
+      "publish_date": "2024-10-01",
+      "version": "1.0",
+      "effective_status": "valid"
+    }
+  ]
+}

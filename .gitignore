@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / 工具
+.idea/
+runtime/
+.codebuddy/
+.workbuddy/
+*.lnk
+*.swp
+
+# 环境与密钥（真实配置不进仓库）
+.env
+.env.local
+*.key
+
+# 数据库与日志
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# RAG 子项目：模型权重与运行时数据卷（体积过大）
+care_knowledge_agent_v1.0/models/
+care_knowledge_agent_v1.0/volumes/
+
+# RAG 切分产物（可由脚本重新生成）
+care_knowledge_agent_v1.0/data/chunks/

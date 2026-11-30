@@ -1,0 +1,20 @@
+{
+  "models-dir": "D:/study/software/PyCharm 2021.2.1/py_workspace/care_knowledge_agent_v1.0/models/mineru",
+  "layoutreader-model-dir": "D:/study/software/PyCharm 2021.2.1/py_workspace/care_knowledge_agent_v1.0/models/layoutreader",
+  "device-mode": "cpu",
+  "layout-config": {
+    "model": "doclayout_yolo"
+  },
+  "formula-config": {
+    "mfd_model": "yolo_v8_mfd",
+    "mfr_model": "unimernet_small",
+    "enable": false
+  },
+  "table-config": {
+    "model": "rapid_table",
+    "sub_model": "slanet_plus",
+    "enable": false,
+    "max_time": 400
+  },
+  "config_version": "1.3.0"
+}

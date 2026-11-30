@@ -1,0 +1,28 @@
+# 养老智能体 —— 依赖说明
+#
+# 骨架设计为「零依赖可跑」：只用 Python 3.10+ 标准库
+# 即可 import 全部模块并执行 python -m care_agent.demo。
+#
+# 下列依赖按需启用，全部为可选：
+
+# 工作流编排（可选）：启用 orchestration.graph.build_langgraph()
+# langgraph>=0.2
+
+# 语义检索（可选）：启用 knowledge.vector_store.SentenceTransformersEmbedder
+# sentence-transformers>=2.7
+
+# HTTP 服务：启用 care_agent.create_app()（main.py）
+fastapi>=0.110
+uvicorn>=0.29
+
+# Streamlit 前端：streamlit_app.py 通过 HTTP 调用后端
+streamlit>=1.30
+requests>=2.31
+
+# LoRA 意图分类（可选）：规则未命中时调用本地 Qwen3-0.6B + PEFT 适配器
+# 需要 torch / transformers / peft；未安装时自动降级为纯规则识别
+# torch>=2.0  transformers>=4.40  peft>=0.10
+
+# JWT 鉴权：security/auth.py 用标准库 hmac/base64/json 实现 HS256，无需 PyJWT
+
+# 企业微信 / 短信推送（可选）：启用 tools/notify.py 的真实投递（requests 已由前端依赖引入）

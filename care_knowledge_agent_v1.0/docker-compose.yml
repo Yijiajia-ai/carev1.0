@@ -1,0 +1,60 @@
+# 本项目仅编排 PostgreSQL（业务库 + 知识库元数据）。
+# 需要向量检索时把镜像换成 pgvector/pgvector:pg16 并执行 docker compose pull，
+# 然后在库里 CREATE EXTENSION vector;（当前环境复用本地已有的 postgres:17 镜像，离线可起）。
+#
+# Milvus 复用本机已有 standalone 栈（镜像 milvusdb/milvus:v2.4.4，19530/9091）：
+#   docker start milvus-etcd milvus-minio milvus-standalone
+# 如需全新部署，把下面 milvus 段的注释打开即可（会额外拉取约 1.5G 镜像）。
+
+services:
+  postgres:
+    container_name: care-postgres
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: project_db
+      TZ: Asia/Shanghai
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./volumes/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d project_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # etcd:
+  #   container_name: milvus-etcd
+  #   image: quay.io/coreos/etcd:v3.5.5
+  #   environment:
+  #     ETCD_AUTO_COMPACTION_MODE: revision
+  #     ETCD_AUTO_COMPACTION_RETENTION: "1000"
+  #     ETCD_QUOTA_BACKEND_BYTES: "4294967296"
+  #     ETCD_SNAPSHOT_COUNT: "50000"
+  #   volumes: ["../volumes/etcd:/etcd"]
+  #   command: etcd -advertise-client-urls=http://etcd:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
+  #
+  # minio:
+  #   container_name: milvus-minio
+  #   image: minio/minio:RELEASE.2023-03-20T20-16-18Z
+  #   environment:
+  #     MINIO_ACCESS_KEY: minioadmin
+  #     MINIO_SECRET_KEY: minioadmin
+  #   ports: ["9000:9000", "9001:9001"]
+  #   volumes: ["../volumes/minio:/minio_data"]
+  #   command: minio server /minio_data --console-address ":9001"
+  #
+  # standalone:
+  #   container_name: milvus-standalone
+  #   image: milvusdb/milvus:v2.5.10
+  #   command: ["milvus", "run", "standalone"]
+  #   security_opt: ["seccomp:unconfined"]
+  #   environment:
+  #     ETCD_ENDPOINTS: etcd:2379
+  #     MINIO_ADDRESS: minio:9000
+  #   volumes: ["../volumes/milvus:/var/lib/milvus"]
+  #   ports: ["19530:19530", "9091:9091"]
+  #   depends_on: [etcd, minio]

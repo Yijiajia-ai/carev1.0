@@ -1,0 +1,11 @@
+volumes/
+models/
+config/mineru.local.json
+__pycache__/
+.pytest_cache/
+.idea/
+.env
+
+# 解析/分块中间产物（保留目录占位）
+data/processed/*
+!data/processed/**/.gitkeep
