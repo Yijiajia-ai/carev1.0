@@ -50,7 +50,7 @@ class LLMConfig:
             "CARE_LLM_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
         )
     )
-    api_key: str = field(default_factory=lambda: os.getenv("CARE_LLM_API_KEY", "sk-ws-H.XDXRMDX.BWuf.MEQCIFEcRs2gI0ZSTf4d5H-DvFk55KXIYZx_7hU5rGvQSciTAiBsPptKJYjzGXpy3fW6u0qyQn9YuuF6Pu1JT5y2XV4uVw"))
+    api_key: str = field(default_factory=lambda: os.getenv("CARE_LLM_API_KEY", ""))
     model: str = field(default_factory=lambda: os.getenv("CARE_LLM_MODEL", "qwen-plus"))
     temperature: float = 0.3
     timeout: int = 60
